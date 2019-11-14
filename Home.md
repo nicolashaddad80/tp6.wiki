@@ -2,6 +2,6 @@
 ## 1.Modelisation - Diagramme de Classes pour la partie commune (avant introduction du numero de compte)
 ![](http://nicolas.haddad80.free.fr/tps/tp6/modelisation/Diagrammedeclasses.png)
 ## 2.1 Modelisation - Diagramme de Classes pour la solution 1
-http://nicolas.haddad80.free.fr/tps/tp6/modelisation/Diagrammedeclasses1.png
+![](http://nicolas.haddad80.free.fr/tps/tp6/modelisation/Diagrammedeclasses1.png)
 ## 2.2 Modelisation - Diagramme de Classes pour la solution 2
-http://nicolas.haddad80.free.fr/tps/tp6/modelisation/Diagrammedeclasses1.png
+![](http://nicolas.haddad80.free.fr/tps/tp6/modelisation/Diagrammedeclasses1.png)
